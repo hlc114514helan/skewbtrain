@@ -1,0 +1,1772 @@
+[
+ {
+  "id": 1,
+  "name": "Adj 1",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x r' R r' R",
+   "x R r' R r'"
+  ],
+  "setups": [
+   "x' R' r R' r",
+   "x' r R' r R'"
+  ],
+  "img": "images/adj-01.png",
+  "band": 0,
+  "col": 1
+ },
+ {
+  "id": 2,
+  "name": "Adj 2",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x r2' R r R r'",
+   "x r' R r R r",
+   "x B r' R B R"
+  ],
+  "setups": [
+   "x' r R' r' R' r2",
+   "x' r' R' r' R' r",
+   "x' R' B' R' r B'"
+  ],
+  "img": "images/adj-02.png",
+  "band": 0,
+  "col": 4
+ },
+ {
+  "id": 3,
+  "name": "Adj 3",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R r' R'",
+   "x z r R r R' b"
+  ],
+  "setups": [
+   "x' R r R' r R",
+   "z' x' b' R r' R' r'"
+  ],
+  "img": "images/adj-03.png",
+  "band": 0,
+  "col": 7
+ },
+ {
+  "id": 4,
+  "name": "Adj 4",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x r R r' R r",
+   "x z' R' r' R' r B'"
+  ],
+  "setups": [
+   "x' r' R' r R' r'",
+   "z x' B r' R r R"
+  ],
+  "img": "images/adj-04.png",
+  "band": 0,
+  "col": 10
+ },
+ {
+  "id": 5,
+  "name": "Adj 5",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x R r R",
+   "x r B R' B'"
+  ],
+  "setups": [
+   "x' R' r' R'",
+   "x' B R B' r'"
+  ],
+  "img": "images/adj-05.png",
+  "band": 0,
+  "col": 13
+ },
+ {
+  "id": 6,
+  "name": "Adj 6",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x R' r",
+   "x r R'"
+  ],
+  "setups": [
+   "x' r' R",
+   "x' R r'"
+  ],
+  "img": "images/adj-06.png",
+  "band": 0,
+  "col": 16
+ },
+ {
+  "id": 7,
+  "name": "Adj 7",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x R r' R' r' R'",
+   "x R' r' R' r' R",
+   "x z' r' B R' r' R'"
+  ],
+  "setups": [
+   "x' R r R r R'",
+   "x' R' r R r R",
+   "z x' R r R B' r"
+  ],
+  "img": "images/adj-07.png",
+  "band": 0,
+  "col": 19
+ },
+ {
+  "id": 8,
+  "name": "Adj 8",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x z' r' R r B'",
+   "x B R' B' r"
+  ],
+  "setups": [
+   "z x' B r' R' r",
+   "x' r' B R B'"
+  ],
+  "img": "images/adj-08.png",
+  "band": 0,
+  "col": 22
+ },
+ {
+  "id": 9,
+  "name": "Adj 9",
+  "group": "Adj 1–9",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r'",
+   "x z' B' r' R r"
+  ],
+  "setups": [
+   "x' r R r",
+   "z x' r' R' r B"
+  ],
+  "img": "images/adj-09.png",
+  "band": 0,
+  "col": 25
+ },
+ {
+  "id": 10,
+  "name": "Adj 10",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r' R' r'",
+   "x R' r2' R r R",
+   "x z' R B r' R r"
+  ],
+  "setups": [
+   "x' r R r R r'",
+   "x' R' r' R' r2 R",
+   "z x' r' R' r B' R'"
+  ],
+  "img": "images/adj-10.png",
+  "band": 1,
+  "col": 1
+ },
+ {
+  "id": 11,
+  "name": "Adj 11",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x R r R' r R",
+   "x z' r' R r R B"
+  ],
+  "setups": [
+   "x' R' r' R r' R'",
+   "z x' B' R' r' R' r"
+  ],
+  "img": "images/adj-11.png",
+  "band": 1,
+  "col": 4
+ },
+ {
+  "id": 12,
+  "name": "Adj 12",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x r2' R r"
+  ],
+  "setups": [
+   "x' r' R' r2"
+  ],
+  "img": "images/adj-12.png",
+  "band": 1,
+  "col": 7
+ },
+ {
+  "id": 13,
+  "name": "Adj 13",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R'"
+  ],
+  "setups": [
+   "x' R r R"
+  ],
+  "img": "images/adj-13.png",
+  "band": 1,
+  "col": 10
+ },
+ {
+  "id": 14,
+  "name": "Adj 14",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x R r'"
+  ],
+  "setups": [
+   "x' r R'"
+  ],
+  "img": "images/adj-14.png",
+  "band": 1,
+  "col": 13
+ },
+ {
+  "id": 15,
+  "name": "Adj 15",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x z' r' R' r B",
+   "x z R r R' b'"
+  ],
+  "setups": [
+   "z x' B' r' R r",
+   "z' x' b R r' R'"
+  ],
+  "img": "images/adj-15.png",
+  "band": 1,
+  "col": 16
+ },
+ {
+  "id": 16,
+  "name": "Adj 16",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r R' r'",
+   "x B R' B' R' r'"
+  ],
+  "setups": [
+   "x' r R r' R r",
+   "x' r R B R B'"
+  ],
+  "img": "images/adj-16.png",
+  "band": 1,
+  "col": 19
+ },
+ {
+  "id": 17,
+  "name": "Adj 17",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [
+   "x r' R r R r' R'",
+   "x R r' R' r' R r",
+   "x b' B r' R' r'"
+  ],
+  "setups": [
+   "x' R r R' r' R' r",
+   "x' r' R' r R r R'",
+   "x' r R r B' b"
+  ],
+  "img": "images/adj-17.png",
+  "band": 1,
+  "col": 22
+ },
+ {
+  "id": 18,
+  "name": "Adj 18",
+  "group": "Adj 10–18",
+  "algset": "Adj",
+  "algs": [],
+  "setups": [],
+  "img": "images/adj-18.png",
+  "band": 1,
+  "col": 25
+ },
+ {
+  "id": 19,
+  "name": "Adj 19",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x z2 r' b' B r'",
+   "x R' r' R' r' R r",
+   "x r R r' R' r' R'"
+  ],
+  "setups": [
+   "z2 x' r B' b r",
+   "x' r' R' r R r R",
+   "x' R r R r R' r'"
+  ],
+  "img": "images/adj-19.png",
+  "band": 2,
+  "col": 1
+ },
+ {
+  "id": 20,
+  "name": "Adj 20",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x z' R r' R r B'",
+   "x R' r R' r R",
+   "x r B R' B' r"
+  ],
+  "setups": [
+   "z x' B r' R' r R'",
+   "x' R' r' R r' R",
+   "x' r' B R B' r'"
+  ],
+  "img": "images/adj-20.png",
+  "band": 2,
+  "col": 4
+ },
+ {
+  "id": 21,
+  "name": "Adj 21",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x R' r'"
+  ],
+  "setups": [
+   "x' r R"
+  ],
+  "img": "images/adj-21.png",
+  "band": 2,
+  "col": 7
+ },
+ {
+  "id": 22,
+  "name": "Adj 22",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x R r' R"
+  ],
+  "setups": [
+   "x' R' r R'"
+  ],
+  "img": "images/adj-22.png",
+  "band": 2,
+  "col": 10
+ },
+ {
+  "id": 23,
+  "name": "Adj 23",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x R r2' R r",
+   "x r' R r R r'"
+  ],
+  "setups": [
+   "x' r' R' r2 R'",
+   "x' r R' r' R' r"
+  ],
+  "img": "images/adj-23.png",
+  "band": 2,
+  "col": 13
+ },
+ {
+  "id": 24,
+  "name": "Adj 24",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x z' B' R r' R r",
+   "x z' B r' R' r B",
+   "x z r R r R' b'"
+  ],
+  "setups": [
+   "z x' r' R' r R' B",
+   "z x' B' r' R r B'",
+   "z' x' b R r' R' r'"
+  ],
+  "img": "images/adj-24.png",
+  "band": 2,
+  "col": 16
+ },
+ {
+  "id": 25,
+  "name": "Adj 25",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x z' r' R' r B'",
+   "x r' R r' R r"
+  ],
+  "setups": [
+   "z x' B r' R r",
+   "x' r' R' r R' r"
+  ],
+  "img": "images/adj-25.png",
+  "band": 2,
+  "col": 19
+ },
+ {
+  "id": 26,
+  "name": "Adj 26",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x r2' R r R",
+   "x r' B R' B'",
+   "x B R' B' r'"
+  ],
+  "setups": [
+   "x' R' r' R' r2",
+   "x' B R B' r",
+   "x' r B R B'"
+  ],
+  "img": "images/adj-26.png",
+  "band": 2,
+  "col": 22
+ },
+ {
+  "id": 27,
+  "name": "Adj 27",
+  "group": "Adj 19–27",
+  "algset": "Adj",
+  "algs": [
+   "x r' R'"
+  ],
+  "setups": [
+   "x' R r"
+  ],
+  "img": "images/adj-27.png",
+  "band": 2,
+  "col": 25
+ },
+ {
+  "id": 28,
+  "name": "Adj 28",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x z' r R B' r",
+   "x r2' R r R r' R'",
+   "x R' r2' R r R r'"
+  ],
+  "setups": [
+   "z x' r' B R' r'",
+   "x' R r R' r' R' r2",
+   "x' r R' r' R' r2 R"
+  ],
+  "img": "images/adj-28.png",
+  "band": 3,
+  "col": 1
+ },
+ {
+  "id": 29,
+  "name": "Adj 29",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x r R"
+  ],
+  "setups": [
+   "x' R' r'"
+  ],
+  "img": "images/adj-29.png",
+  "band": 3,
+  "col": 4
+ },
+ {
+  "id": 30,
+  "name": "Adj 30",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x r2' R' r R' r'",
+   "x z' B' r' R r B'",
+   "x z r' R r' R' b"
+  ],
+  "setups": [
+   "x' r R r' R r2",
+   "z x' B r' R' r B",
+   "z' x' b' R r R' r"
+  ],
+  "img": "images/adj-30.png",
+  "band": 3,
+  "col": 7
+ },
+ {
+  "id": 31,
+  "name": "Adj 31",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x z R r R' b",
+   "x R r' R r' R'"
+  ],
+  "setups": [
+   "z' x' b' R r' R'",
+   "x' R r R' r R'"
+  ],
+  "img": "images/adj-31.png",
+  "band": 3,
+  "col": 10
+ },
+ {
+  "id": 32,
+  "name": "Adj 32",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x R r"
+  ],
+  "setups": [
+   "x' r' R'"
+  ],
+  "img": "images/adj-32.png",
+  "band": 3,
+  "col": 13
+ },
+ {
+  "id": 33,
+  "name": "Adj 33",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x z' B r' R r",
+   "x r' R r B",
+   "x R' r' R' r'"
+  ],
+  "setups": [
+   "z x' r' R' r B'",
+   "x' B' r' R' r",
+   "x' r R r R"
+  ],
+  "img": "images/adj-33.png",
+  "band": 3,
+  "col": 16
+ },
+ {
+  "id": 34,
+  "name": "Adj 34",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x r' R r'"
+  ],
+  "setups": [
+   "x' r R' r"
+  ],
+  "img": "images/adj-34.png",
+  "band": 3,
+  "col": 19
+ },
+ {
+  "id": 35,
+  "name": "Adj 35",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R' r B",
+   "x R' b B b' R'",
+   "x r R' B R' B'"
+  ],
+  "setups": [
+   "x' B' r' R r R",
+   "x' R b B' b' R",
+   "x' B R B' R r'"
+  ],
+  "img": "images/adj-35.png",
+  "band": 3,
+  "col": 22
+ },
+ {
+  "id": 36,
+  "name": "Adj 36",
+  "group": "Adj 28–36",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r' R'",
+   "x R r R' r' R"
+  ],
+  "setups": [
+   "x' R r R r",
+   "x' R' r R r' R'"
+  ],
+  "img": "images/adj-36.png",
+  "band": 3,
+  "col": 25
+ },
+ {
+  "id": 37,
+  "name": "Adj 37",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r' R"
+  ],
+  "setups": [
+   "x' R' r R r'"
+  ],
+  "img": "images/adj-37.png",
+  "band": 4,
+  "col": 1
+ },
+ {
+  "id": 38,
+  "name": "Adj 38",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x R' r R r'"
+  ],
+  "setups": [
+   "x' r R' r' R"
+  ],
+  "img": "images/adj-38.png",
+  "band": 4,
+  "col": 4
+ },
+ {
+  "id": 39,
+  "name": "Adj 39",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r2' R r",
+   "x R' r R' r' R'"
+  ],
+  "setups": [
+   "x' r' R' r2 R r'",
+   "x' R r R r' R"
+  ],
+  "img": "images/adj-39.png",
+  "band": 4,
+  "col": 7
+ },
+ {
+  "id": 40,
+  "name": "Adj 40",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r' R r'",
+   "x R r R r' R"
+  ],
+  "setups": [
+   "x' r R' r R r",
+   "x' R' r R' r' R'"
+  ],
+  "img": "images/adj-40.png",
+  "band": 4,
+  "col": 10
+ },
+ {
+  "id": 41,
+  "name": "Adj 41",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R"
+  ],
+  "setups": [
+   "x' R' r R"
+  ],
+  "img": "images/adj-41.png",
+  "band": 4,
+  "col": 13
+ },
+ {
+  "id": 42,
+  "name": "Adj 42",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r' R r'",
+   "x z' B r' R' r B'"
+  ],
+  "setups": [
+   "x' r R' r R r'",
+   "z x' B r' R r B'"
+  ],
+  "img": "images/adj-42.png",
+  "band": 4,
+  "col": 16
+ },
+ {
+  "id": 43,
+  "name": "Adj 43",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r' R r",
+   "x r' B R B' R'",
+   "x B R B' r' R'"
+  ],
+  "setups": [
+   "x' r' R' r R r",
+   "x' R B R' B' r",
+   "x' R r B R' B'"
+  ],
+  "img": "images/adj-43.png",
+  "band": 4,
+  "col": 19
+ },
+ {
+  "id": 44,
+  "name": "Adj 44",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x R' r2' R r"
+  ],
+  "setups": [
+   "x' r' R' r2 R"
+  ],
+  "img": "images/adj-44.png",
+  "band": 4,
+  "col": 22
+ },
+ {
+  "id": 45,
+  "name": "Adj 45",
+  "group": "Adj 37–45",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r R r'",
+   "x R r2' R r R",
+   "x R B R' B' r'"
+  ],
+  "setups": [
+   "x' r R' r' R r",
+   "x' R' r' R' r2 R'",
+   "x' r B R B' R'"
+  ],
+  "img": "images/adj-45.png",
+  "band": 4,
+  "col": 25
+ },
+ {
+  "id": 46,
+  "name": "Adj 46",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x r R r R'"
+  ],
+  "setups": [
+   "x' R r' R' r'"
+  ],
+  "img": "images/adj-46.png",
+  "band": 5,
+  "col": 1
+ },
+ {
+  "id": 47,
+  "name": "Adj 47",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r' R'"
+  ],
+  "setups": [
+   "x' R r R r'"
+  ],
+  "img": "images/adj-47.png",
+  "band": 5,
+  "col": 4
+ },
+ {
+  "id": 48,
+  "name": "Adj 48",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x R' r R' r'"
+  ],
+  "setups": [
+   "x' r R r' R"
+  ],
+  "img": "images/adj-48.png",
+  "band": 5,
+  "col": 7
+ },
+ {
+  "id": 49,
+  "name": "Adj 49",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x R' B r' R r",
+   "x R r R' r' R",
+   "x z' R' r' R r B"
+  ],
+  "setups": [
+   "x' r' R' r B' R",
+   "x' R' r R r' R'",
+   "z x' B' r' R' r R"
+  ],
+  "img": "images/adj-49.png",
+  "band": 5,
+  "col": 10
+ },
+ {
+  "id": 50,
+  "name": "Adj 50",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x r R r'"
+  ],
+  "setups": [
+   "x' r R' r'"
+  ],
+  "img": "images/adj-50.png",
+  "band": 5,
+  "col": 13
+ },
+ {
+  "id": 51,
+  "name": "Adj 51",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x R r R r R'",
+   "x z' B r' R' r R",
+   "x z' R' r R B' r"
+  ],
+  "setups": [
+   "x' R r' R' r' R'",
+   "z x' R' r' R r B'",
+   "z x' r' B R' r' R"
+  ],
+  "img": "images/adj-51.png",
+  "band": 5,
+  "col": 16
+ },
+ {
+  "id": 52,
+  "name": "Adj 52",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x R' r R r' R",
+   "x z b' R r R' b"
+  ],
+  "setups": [
+   "x' R' r R' r' R",
+   "z' x' b' R r' R' b"
+  ],
+  "img": "images/adj-52.png",
+  "band": 5,
+  "col": 19
+ },
+ {
+  "id": 53,
+  "name": "Adj 53",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R r'"
+  ],
+  "setups": [
+   "x' r R' r R"
+  ],
+  "img": "images/adj-53.png",
+  "band": 5,
+  "col": 22
+ },
+ {
+  "id": 54,
+  "name": "Adj 54",
+  "group": "Adj 46–54",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r' R r",
+   "x r B R B' R'"
+  ],
+  "setups": [
+   "x' r' R' r R r'",
+   "x' R B R' B' r'"
+  ],
+  "img": "images/adj-54.png",
+  "band": 5,
+  "col": 25
+ },
+ {
+  "id": 55,
+  "name": "Adj 55",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x r' R' r' R"
+  ],
+  "setups": [
+   "x' R' r R r"
+  ],
+  "img": "images/adj-55.png",
+  "band": 6,
+  "col": 1
+ },
+ {
+  "id": 56,
+  "name": "Adj 56",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r R r'",
+   "x z' r B' R B r'",
+   "x z' B' r R B' r"
+  ],
+  "setups": [
+   "x' r R' r' R r'",
+   "z x' r B' R' B r'",
+   "z x' r' B R' r' B"
+  ],
+  "img": "images/adj-56.png",
+  "band": 6,
+  "col": 4
+ },
+ {
+  "id": 57,
+  "name": "Adj 57",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x R' r' R"
+  ],
+  "setups": [
+   "x' R' r R"
+  ],
+  "img": "images/adj-57.png",
+  "band": 6,
+  "col": 7
+ },
+ {
+  "id": 58,
+  "name": "Adj 58",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x z' B r' R r B'",
+   "x r' R' r R r",
+   "x R B R' B' r"
+  ],
+  "setups": [
+   "z x' B r' R' r B'",
+   "x' r' R' r' R r",
+   "x' r' B R B' R'"
+  ],
+  "img": "images/adj-58.png",
+  "band": 6,
+  "col": 10
+ },
+ {
+  "id": 59,
+  "name": "Adj 59",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x R' r R' r' R",
+   "x z2 B r' b' B r'",
+   "x B' r R' r' B"
+  ],
+  "setups": [
+   "x' R' r R r' R",
+   "z2 x' r B' b r B'",
+   "x' B' r R r' B"
+  ],
+  "img": "images/adj-59.png",
+  "band": 6,
+  "col": 13
+ },
+ {
+  "id": 60,
+  "name": "Adj 60",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x z' R' r' R r B'",
+   "x R r R' r' R'",
+   "x z b' R r' R' b"
+  ],
+  "setups": [
+   "z x' B r' R' r R",
+   "x' R r R r' R'",
+   "z' x' b' R r R' b"
+  ],
+  "img": "images/adj-60.png",
+  "band": 6,
+  "col": 16
+ },
+ {
+  "id": 61,
+  "name": "Adj 61",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x r R' r'"
+  ],
+  "setups": [
+   "x' r R r'"
+  ],
+  "img": "images/adj-61.png",
+  "band": 6,
+  "col": 19
+ },
+ {
+  "id": 62,
+  "name": "Adj 62",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x r R r' R"
+  ],
+  "setups": [
+   "x' R' r R' r'"
+  ],
+  "img": "images/adj-62.png",
+  "band": 6,
+  "col": 22
+ },
+ {
+  "id": 63,
+  "name": "Adj 63",
+  "group": "Adj 55–63",
+  "algset": "Adj",
+  "algs": [
+   "x R r R r'"
+  ],
+  "setups": [
+   "x' r R' r' R'"
+  ],
+  "img": "images/adj-63.png",
+  "band": 6,
+  "col": 25
+ },
+ {
+  "id": 64,
+  "name": "Adj 64",
+  "group": "Adj 64",
+  "algset": "Adj",
+  "algs": [
+   "x R' r R r R'",
+   "x z' B' r' R' r R"
+  ],
+  "setups": [
+   "x' R r' R' r' R",
+   "z x' R' r' R r B"
+  ],
+  "img": "images/adj-64.png",
+  "band": 7,
+  "col": 1
+ },
+ {
+  "id": 65,
+  "name": "Opp 1",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x r' R r' R' B'",
+   "x r' B' r' B' r"
+  ],
+  "setups": [
+   "x' B R r R' r",
+   "x' r' B r B r"
+  ],
+  "img": "images/opp-01.png",
+  "band": 0,
+  "col": 1
+ },
+ {
+  "id": 66,
+  "name": "Opp 2",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x B r'"
+  ],
+  "setups": [
+   "x' r B'"
+  ],
+  "img": "images/opp-02.png",
+  "band": 0,
+  "col": 4
+ },
+ {
+  "id": 67,
+  "name": "Opp 3",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x z r' R' r R' b'",
+   "x z' r R r b' r"
+  ],
+  "setups": [
+   "z' x' b R r' R r",
+   "z x' r' b r' R' r'"
+  ],
+  "img": "images/opp-03.png",
+  "band": 0,
+  "col": 7
+ },
+ {
+  "id": 68,
+  "name": "Opp 4",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x z' b R r' R r",
+   "x r' R' r B r' R",
+   "x R' r R' B' R'"
+  ],
+  "setups": [
+   "z x' r' R' r R' b'",
+   "x' R' r B' r' R r",
+   "x' R B R r' R"
+  ],
+  "img": "images/opp-04.png",
+  "band": 0,
+  "col": 10
+ },
+ {
+  "id": 69,
+  "name": "Opp 5",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x z2 B R r' R'",
+   "x R r R' B'",
+   "x z2 r' B' r B"
+  ],
+  "setups": [
+   "z2 x' R r R' B'",
+   "x' B R r' R'",
+   "z2 x' B' r' B r"
+  ],
+  "img": "images/opp-05.png",
+  "band": 0,
+  "col": 13
+ },
+ {
+  "id": 70,
+  "name": "Opp 6",
+  "group": "Opp 1–6",
+  "algset": "Opp",
+  "algs": [
+   "x z r' R r b'"
+  ],
+  "setups": [
+   "z' x' b r' R' r"
+  ],
+  "img": "images/opp-06.png",
+  "band": 0,
+  "col": 16
+ },
+ {
+  "id": 71,
+  "name": "Opp 7",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x z R r' R r b",
+   "x r B r B r'"
+  ],
+  "setups": [
+   "z' x' b' r' R' r R'",
+   "x' r B' r' B' r'"
+  ],
+  "img": "images/opp-07.png",
+  "band": 1,
+  "col": 1
+ },
+ {
+  "id": 72,
+  "name": "Opp 8",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x R r R' r B",
+   "x z' r' b' r' R r'"
+  ],
+  "setups": [
+   "x' B' r' R r' R'",
+   "z x' r R' r b r"
+  ],
+  "img": "images/opp-08.png",
+  "band": 1,
+  "col": 4
+ },
+ {
+  "id": 73,
+  "name": "Opp 9",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x r' B"
+  ],
+  "setups": [
+   "x' B' r"
+  ],
+  "img": "images/opp-09.png",
+  "band": 1,
+  "col": 7
+ },
+ {
+  "id": 74,
+  "name": "Opp 10",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x R r' R' B"
+  ],
+  "setups": [
+   "x' B' R r R'"
+  ],
+  "img": "images/opp-10.png",
+  "band": 1,
+  "col": 10
+ },
+ {
+  "id": 75,
+  "name": "Opp 11",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x z b' r' R r",
+   "x z' r' R' r b",
+   "x z2 r B r' B'"
+  ],
+  "setups": [
+   "z' x' r' R' r b",
+   "z x' b' r' R r",
+   "z2 x' B r B' r'"
+  ],
+  "img": "images/opp-11.png",
+  "band": 1,
+  "col": 13
+ },
+ {
+  "id": 76,
+  "name": "Opp 12",
+  "group": "Opp 7–12",
+  "algset": "Opp",
+  "algs": [
+   "x B' r' R r' R'",
+   "x R B' R r R"
+  ],
+  "setups": [
+   "x' R r R' r B",
+   "x' R' r' R' B R'"
+  ],
+  "img": "images/opp-12.png",
+  "band": 1,
+  "col": 16
+ },
+ {
+  "id": 77,
+  "name": "Opp 13",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x r B r' B r"
+  ],
+  "setups": [
+   "x' r' B' r B' r'"
+  ],
+  "img": "images/opp-13.png",
+  "band": 2,
+  "col": 1
+ },
+ {
+  "id": 78,
+  "name": "Opp 14",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x r' B' r B' r'"
+  ],
+  "setups": [
+   "x' r B r' B r"
+  ],
+  "img": "images/opp-14.png",
+  "band": 2,
+  "col": 4
+ },
+ {
+  "id": 79,
+  "name": "Opp 15",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x z2 B r' B r'",
+   "x z' b' R b' R"
+  ],
+  "setups": [
+   "z2 x' r B' r B'",
+   "z x' R' b R' b"
+  ],
+  "img": "images/opp-15.png",
+  "band": 2,
+  "col": 7
+ },
+ {
+  "id": 80,
+  "name": "Opp 16",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x r' B' r'"
+  ],
+  "setups": [
+   "x' r B r"
+  ],
+  "img": "images/opp-16.png",
+  "band": 2,
+  "col": 10
+ },
+ {
+  "id": 81,
+  "name": "Opp 17",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x r B r"
+  ],
+  "setups": [
+   "x' r' B' r'"
+  ],
+  "img": "images/opp-17.png",
+  "band": 2,
+  "col": 13
+ },
+ {
+  "id": 82,
+  "name": "Opp 18",
+  "group": "Opp 13–18",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r B r' R r' R'",
+   "x z' R' b' R r' R r"
+  ],
+  "setups": [
+   "z2 x' R r R' r B' r'",
+   "z x' r' R' r R' b R"
+  ],
+  "img": "images/opp-18.png",
+  "band": 2,
+  "col": 16
+ },
+ {
+  "id": 83,
+  "name": "Opp 19",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x B' r B"
+  ],
+  "setups": [
+   "x' B' r' B"
+  ],
+  "img": "images/opp-19.png",
+  "band": 3,
+  "col": 1
+ },
+ {
+  "id": 84,
+  "name": "Opp 20",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x r B r'"
+  ],
+  "setups": [
+   "x' r B' r'"
+  ],
+  "img": "images/opp-20.png",
+  "band": 3,
+  "col": 4
+ },
+ {
+  "id": 85,
+  "name": "Opp 21",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x z b' R r' R r",
+   "x R' r B r' R"
+  ],
+  "setups": [
+   "z' x' r' R' r R' b",
+   "x' R' r B' r' R"
+  ],
+  "img": "images/opp-21.png",
+  "band": 3,
+  "col": 7
+ },
+ {
+  "id": 86,
+  "name": "Opp 22",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x r' B r' B'"
+  ],
+  "setups": [
+   "x' B r B' r"
+  ],
+  "img": "images/opp-22.png",
+  "band": 3,
+  "col": 10
+ },
+ {
+  "id": 87,
+  "name": "Opp 23",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x z' b r' R' r R"
+  ],
+  "setups": [
+   "z x' R' r' R r b'"
+  ],
+  "img": "images/opp-23.png",
+  "band": 3,
+  "col": 13
+ },
+ {
+  "id": 88,
+  "name": "Opp 24",
+  "group": "Opp 19–24",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r' B' r B'",
+   "x r R r' R' B",
+   "x z2 B R r' R' B"
+  ],
+  "setups": [
+   "z2 x' B r' B r",
+   "x' B' R r R' r'",
+   "z2 x' B' R r R' B'"
+  ],
+  "img": "images/opp-24.png",
+  "band": 3,
+  "col": 16
+ },
+ {
+  "id": 89,
+  "name": "Opp 25",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x z2 B r' B'"
+  ],
+  "setups": [
+   "z2 x' B r B'"
+  ],
+  "img": "images/opp-25.png",
+  "band": 4,
+  "col": 1
+ },
+ {
+  "id": 90,
+  "name": "Opp 26",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r' B' r"
+  ],
+  "setups": [
+   "z2 x' r' B r"
+  ],
+  "img": "images/opp-26.png",
+  "band": 4,
+  "col": 4
+ },
+ {
+  "id": 91,
+  "name": "Opp 27",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x B r' R r' R'",
+   "x z2 b r' B' r b'"
+  ],
+  "setups": [
+   "x' R r R' r B'",
+   "z2 x' b r' B r b'"
+  ],
+  "img": "images/opp-27.png",
+  "band": 4,
+  "col": 7
+ },
+ {
+  "id": 92,
+  "name": "Opp 28",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x B r' B r"
+  ],
+  "setups": [
+   "x' r' B' r B'"
+  ],
+  "img": "images/opp-28.png",
+  "band": 4,
+  "col": 10
+ },
+ {
+  "id": 93,
+  "name": "Opp 29",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x z b' R' r' R r"
+  ],
+  "setups": [
+   "z' x' r' R' r R b"
+  ],
+  "img": "images/opp-29.png",
+  "band": 4,
+  "col": 13
+ },
+ {
+  "id": 94,
+  "name": "Opp 30",
+  "group": "Opp 25–30",
+  "algset": "Opp",
+  "algs": [
+   "x r B r' B",
+   "x z R' r' R r b'"
+  ],
+  "setups": [
+   "x' B' r B' r'",
+   "z' x' b r' R' r R"
+  ],
+  "img": "images/opp-30.png",
+  "band": 4,
+  "col": 16
+ },
+ {
+  "id": 95,
+  "name": "Opp 31",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x B' r B'"
+  ],
+  "setups": [
+   "x' B r' B"
+  ],
+  "img": "images/opp-31.png",
+  "band": 5,
+  "col": 1
+ },
+ {
+  "id": 96,
+  "name": "Opp 32",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x z2 B r' B r' B'",
+   "x z r' R r R b R'",
+   "x z2 R' r b' B R'"
+  ],
+  "setups": [
+   "z2 x' B r B' r B'",
+   "z' x' R b' R' r' R' r",
+   "z2 x' R B' b r' R"
+  ],
+  "img": "images/opp-32.png",
+  "band": 5,
+  "col": 4
+ },
+ {
+  "id": 97,
+  "name": "Opp 33",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x z b' r' R' r R",
+   "x z2 B' r R r' R'",
+   "x z2 r B' r' B' r"
+  ],
+  "setups": [
+   "z' x' R' r' R r b",
+   "z2 x' R r R' r' B",
+   "z2 x' r' B r B r'"
+  ],
+  "img": "images/opp-33.png",
+  "band": 5,
+  "col": 7
+ },
+ {
+  "id": 98,
+  "name": "Opp 34",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r' R r R' r B",
+   "x z' R b' R r' R r",
+   "x z R b r' R' r R"
+  ],
+  "setups": [
+   "z2 x' B' r' R r' R' r",
+   "z x' r' R' r R' b R'",
+   "z' x' R' r' R r b' R'"
+  ],
+  "img": "images/opp-34.png",
+  "band": 5,
+  "col": 10
+ },
+ {
+  "id": 99,
+  "name": "Opp 35",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x B r"
+  ],
+  "setups": [
+   "x' r' B'"
+  ],
+  "img": "images/opp-35.png",
+  "band": 5,
+  "col": 13
+ },
+ {
+  "id": 100,
+  "name": "Opp 36",
+  "group": "Opp 31–36",
+  "algset": "Opp",
+  "algs": [
+   "x z r' R r b",
+   "x z2 B r B r'"
+  ],
+  "setups": [
+   "z' x' b' r' R' r",
+   "z2 x' r B' r' B'"
+  ],
+  "img": "images/opp-36.png",
+  "band": 5,
+  "col": 16
+ },
+ {
+  "id": 101,
+  "name": "Opp 37",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x r B' r"
+  ],
+  "setups": [
+   "x' r' B r'"
+  ],
+  "img": "images/opp-37.png",
+  "band": 6,
+  "col": 1
+ },
+ {
+  "id": 102,
+  "name": "Opp 38",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x B R r R' r'",
+   "x z' b R' r' R r",
+   "x z' R' r' R r b"
+  ],
+  "setups": [
+   "x' r R r' R' B'",
+   "z x' r' R' r R b'",
+   "z x' b' r' R' r R"
+  ],
+  "img": "images/opp-38.png",
+  "band": 6,
+  "col": 4
+ },
+ {
+  "id": 103,
+  "name": "Opp 39",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r' B r' B r",
+   "x b r' R B' b",
+   "x R r' R' r' B' r"
+  ],
+  "setups": [
+   "z2 x' r' B' r B' r",
+   "x' b' B R' r b'",
+   "x' r' B r R r R'"
+  ],
+  "img": "images/opp-39.png",
+  "band": 6,
+  "col": 7
+ },
+ {
+  "id": 104,
+  "name": "Opp 40",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x z2 r' B r' R r' R'",
+   "x z' R' b' R' r' R r",
+   "x z' R r' R' r R' b'"
+  ],
+  "setups": [
+   "z2 x' R r R' r B' r",
+   "z x' r' R' r R b R",
+   "z x' b R r' R r R'"
+  ],
+  "img": "images/opp-40.png",
+  "band": 6,
+  "col": 10
+ },
+ {
+  "id": 105,
+  "name": "Opp 41",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x R r' R' B'",
+   "x B' r' B' r"
+  ],
+  "setups": [
+   "x' B R r R'",
+   "x' r' B r B"
+  ],
+  "img": "images/opp-41.png",
+  "band": 6,
+  "col": 13
+ },
+ {
+  "id": 106,
+  "name": "Opp 42",
+  "group": "Opp 37–42",
+  "algset": "Opp",
+  "algs": [
+   "x r' B'"
+  ],
+  "setups": [
+   "x' B r"
+  ],
+  "img": "images/opp-42.png",
+  "band": 6,
+  "col": 16
+ }
+]

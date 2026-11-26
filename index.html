@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Skewb 基礎層演算法訓練器</title>
+	<link rel="icon" type="image/png" href="icon.png" />
+	<style>
+		:root {
+			--bg: #121417;
+			--card: #1d2127;
+			--text: #e8e6e1;
+			--muted: #a9a69f;
+			--accent: #ffd700;
+			--accent-text: #201d00;
+		}
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			padding: 2.5rem 1rem 4rem;
+			background: var(--bg);
+			color: var(--text);
+			font-family: "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+			line-height: 1.7;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+		main { max-width: 52rem; width: 100%; }
+		h1 {
+			font-size: 2rem;
+			margin: 0 0 0.4rem;
+			display: flex;
+			align-items: center;
+			gap: 0.7rem;
+		}
+		h1 img { width: 2rem; height: 2rem; }
+		.sub { color: var(--muted); margin: 0 0 1.6rem; }
+		.hero {
+			background: var(--card);
+			border: 1px solid #2c323b;
+			border-radius: 14px;
+			padding: 1.4rem 1.6rem;
+			margin-bottom: 1.2rem;
+		}
+		.cta {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.9rem;
+			margin: 1.2rem 0;
+		}
+		.cta a {
+			display: inline-block;
+			padding: 0.75rem 1.4rem;
+			border-radius: 10px;
+			text-decoration: none;
+			font-weight: 700;
+			font-size: 1.05rem;
+		}
+		.primary { background: var(--accent); color: var(--accent-text); }
+		.secondary { background: #2a3038; color: var(--text); border: 1px solid #3a424d; }
+		.cta a:hover { filter: brightness(1.08); }
+		section h2 { font-size: 1.25rem; margin: 1.4rem 0 0.6rem; }
+		ul { margin: 0.4rem 0; padding-left: 1.3rem; }
+		li { margin: 0.25rem 0; }
+		kbd {
+			background: #2a3038;
+			border: 1px solid #454f5b;
+			border-bottom-width: 2px;
+			border-radius: 5px;
+			padding: 0.05rem 0.45rem;
+			font-size: 0.9em;
+		}
+		a { color: #8ab4f8; }
+		footer { margin-top: 2.2rem; color: var(--muted); font-size: 0.85rem; }
+	</style>
+</head>
+<body>
+	<main>
+		<h1><img src="icon.png" alt="" />Skewb 基礎層演算法訓練器</h1>
+		<p class="sub">資料來源：「Skewb basic layers.xlsx」— Adj（64 個 case）＋ Opp（42 個 case），共 106 個 case。</p>
+
+		<div class="hero">
+			<div class="cta">
+				<a class="primary" href="trainer.html">▶ 開始訓練</a>
+				<a class="secondary" href="algsheet.html">📋 演算法總表</a>
+			</div>
+		</div>
+
+		<section class="hero">
+			<h2>怎麼用</h2>
+			<ul>
+				<li>首頁選取要練習的 case（點圖片選取／取消；可整組選取或「全部 Case」）。</li>
+				<li>按右上角 <b>➤ 開始</b> 進入訓練模式：畫面會顯示「題目」——照著題目從<b>完成狀態</b>轉出該 case。</li>
+				<li>看出是哪個 case 後，執行你記住的演算法解回完成狀態，用<b>空白鍵</b>計時（按住變綠再放開開始，再按一次停止）。</li>
+				<li>卡關時按 <kbd>H</kbd> 看提示（case 圖片＋演算法）；<kbd>Shift</kbd>+<kbd>H</kbd> 看上一題提示。</li>
+				<li>「複習」模式會把選取的每個 case 各出一題、不重複。</li>
+				<li>每個 case 都支援自訂演算法（提示視窗裡的 ✏️ 編輯按鈕），會自動儲存在瀏覽器。</li>
+			</ul>
+		</section>
+
+		<section class="hero">
+			<h2>快速鍵</h2>
+			<ul>
+				<li><kbd>Space</kbd> 開始／停止計時　・　<kbd>H</kbd> 目前 case 提示　・　<kbd>R</kbd> 取消選取上一題　・　<kbd>X</kbd> 切換訓練／複習　・　<kbd>B</kbd> 加入書籤　・　<kbd>Delete</kbd> 刪除上一筆時間</li>
+			</ul>
+		</section>
+
+		<section class="hero">
+			<h2>關於</h2>
+			<ul>
+				<li>訓練器引擎改編自 <a href="https://github.com/mihlefeld/Alg-Trainers">mihlefeld/Alg-Trainers</a>（GPL-3.0），參考 <a href="https://mihlefeld.github.io/Alg-Trainers/Skewb-NS2-Trainer/index.html?select">Skewb NS2 Trainer</a>。</li>
+				<li>case 圖片與演算法來自「Skewb basic layers.xlsx」；「設置轉法」為演算法的反序，用於從完成狀態轉出 case。</li>
+				<li>全部檔案可離線使用（雙擊即可開啟，不需架設伺服器）。</li>
+			</ul>
+		</section>
+
+		<footer>Skewb Basic Layers Trainer ・ 繁體中文版</footer>
+	</main>
+</body>
+</html>

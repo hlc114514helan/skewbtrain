@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+<head>
+	<title>
+		Skewb 基礎層 演算法總表
+	</title>
+	<link rel="icon" type="image/png" href="icon.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+	<link rel="stylesheet" type="text/css" href="style/main.css">
+	<link rel="stylesheet" type="text/css" href="style/selection.css">
+	<link rel="stylesheet" type="text/css" href="style/timer.css">
+	<link rel="stylesheet" type="text/css" href="style/settings.css">
+	<link rel="stylesheet" type="text/css" href="style/hint.css">
+	<link rel="stylesheet" type="text/css" href="style/algsheet.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+		rel="stylesheet">
+	<script src="src/color.global.js"></script>
+	<script src="src/version.js"></script>
+	<script src="src/utils.js"></script>
+	<script src="algsinfo.js"></script>
+	<script src="data.js"></script>
+	<script src="src/settings.js"></script>
+</head>
+<body class="niceBody" id="bodyid">
+<h1 id="algsheetTitle">Skewb 基礎層 演算法總表</h1>
+<h2><a href="trainer.html" id="backToTrainerLink">回訓練器</a> ｜ <a href="index.html">回首頁</a></h2>
+<div id="algsheet" class="algsheetGrid" style="width: 80vw;"></div>
+</body>
+<script>
+loadSettings();
+applySettings();
+
+function renderAlgsheet() {
+	const container = document.getElementById('algsheet');
+	container.innerHTML = '';
+	const algsets_info = window.algsets;
+	const groups_info = window.algsGroups;
+	const combined = window.combined;
+	const algs_info = window.algsInfo;
+	if (!algsets_info || !groups_info || !combined) return;
+
+	for (const [algsetName, groupNames] of Object.entries(algsets_info)) {
+        const algsetTitle = document.createElement('div');
+        algsetTitle.innerHTML = `<b>${algsetName}（${groupNames.reduce((n, g) => n + (groups_info[g] || []).length, 0)} 個 case）</b>`;
+        algsetTitle.classList = "borderedContainer itemUnsel pad groupNameDiv fullSpan";
+        algsetTitle.dataset.algset = algsetName;
+        container.appendChild(algsetTitle);
+
+		for (const groupName of groupNames) {
+            const groupTitle = document.createElement('div');
+            groupTitle.className = "borderedContainer itemUnsel pad groupNameDiv fullSpan";
+            groupTitle.innerText = groupName;
+            groupTitle.dataset.group = groupName;
+            container.appendChild(groupTitle);
+
+			const caseIds = groups_info[groupName] || [];
+			for (const caseId of caseIds) {
+				const imgPath = combined[caseId];
+				if (!imgPath) continue;
+                const caseDiv = document.createElement('div');
+                caseDiv.classList = "colFlex";
+                caseDiv.dataset.group = groupName;
+
+                const imgDiv = document.createElement('div');
+                imgDiv.classList = "itemUnsel borderedContainer";
+
+                const caseName = document.createElement('span');
+                caseName.innerText = algs_info[caseId].name;
+                caseName.classList = "caseName";
+                imgDiv.appendChild(caseName);
+                
+                const caseSetup = document.createElement('span');
+                caseSetup.innerText = algs_info[caseId].s;
+                caseSetup.classList = "caseSetup";
+                caseSetup.title = "設置轉法（從完成狀態轉出此 case）";
+                imgDiv.appendChild(caseSetup);
+                
+				const img = document.createElement('img');
+				img.src = imgPath;
+				img.alt = `${groupName} ${caseId}`;
+                img.style.width = '10em';
+                img.classList = "caseImage itemUnsel";
+				img.dataset.caseId = caseId;
+                imgDiv.appendChild(img)
+                
+                const algsDiv = document.createElement('div');
+                algsDiv.classList = "colFlex";
+                for (const alg of algs_info[caseId]['a']) {
+                    const algDiv = document.createElement('div');
+                    algDiv.classList = "borderedContainer pad";
+                    algDiv.style.background = "var(--backgroundDarker)";
+                    algDiv.style.color = "var(--backgroundText)";
+                    algDiv.innerText = alg;
+                    algsDiv.appendChild(algDiv);
+                }
+
+                caseDiv.appendChild(imgDiv);
+                caseDiv.appendChild(algsDiv);
+				container.appendChild(caseDiv);
+			}
+		}
+	}
+}
+
+renderAlgsheet();
+</script>
+</html>

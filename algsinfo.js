@@ -1,0 +1,9 @@
+const timesArrayKey = "skewbBasicLayersTimesArray";
+const selectionArrayKey = "skewbBasicLayersSelection";
+var trainerTitle = "Skewb Basic Layers Trainer";
+var preRotations = [''];
+var postRotations = [''];
+var preMoves = [""];
+var postMoves = preMoves;
+var selCases = [];
+var maxAlgsPerRow = 8;
